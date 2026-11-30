@@ -1,0 +1,9 @@
+{
+  "name": "SafeLox",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/UncleBugDev/SafeLox",
+  "description": "Prevents Loxes from damaging or destroying player structures and bases while still fighting monsters normally. Server & client friendly.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202"
+  ]
+}
